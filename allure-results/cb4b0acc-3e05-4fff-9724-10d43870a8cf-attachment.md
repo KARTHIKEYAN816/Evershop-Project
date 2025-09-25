@@ -1,0 +1,288 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - link "EVERSHOP" [ref=e6] [cursor=pointer]:
+        - /url: http://localhost:3000/admin
+        - img [ref=e7] [cursor=pointer]
+        - generic [ref=e11] [cursor=pointer]: EVERSHOP
+      - generic [ref=e14]:
+        - img [ref=e16]
+        - textbox "Search" [ref=e18]
+      - link "A" [ref=e23] [cursor=pointer]:
+        - /url: "#"
+    - generic [ref=e24]:
+      - list [ref=e28]:
+        - listitem [ref=e29]:
+          - generic [ref=e32]: Quick links
+          - list [ref=e33]:
+            - listitem [ref=e34]:
+              - link "Dashboard" [ref=e35] [cursor=pointer]:
+                - /url: http://localhost:3000/admin
+                - img [ref=e37] [cursor=pointer]
+                - text: Dashboard
+            - listitem [ref=e39]:
+              - link "New Product" [ref=e40] [cursor=pointer]:
+                - /url: http://localhost:3000/admin/products/new
+                - img [ref=e42] [cursor=pointer]
+                - text: New Product
+            - listitem [ref=e45]:
+              - link "New Coupon" [ref=e46] [cursor=pointer]:
+                - /url: http://localhost:3000/admin/coupon/new
+                - img [ref=e48] [cursor=pointer]
+                - text: New Coupon
+        - listitem [ref=e51]:
+          - generic [ref=e54]: Catalog
+          - list [ref=e55]:
+            - listitem [ref=e56]:
+              - link "Products" [ref=e57] [cursor=pointer]:
+                - /url: http://localhost:3000/admin/products
+                - img [ref=e59] [cursor=pointer]
+                - text: Products
+            - listitem [ref=e62]:
+              - link "Categories" [ref=e63] [cursor=pointer]:
+                - /url: http://localhost:3000/admin/categories
+                - img [ref=e65] [cursor=pointer]
+                - text: Categories
+            - listitem [ref=e67]:
+              - link "Collections" [ref=e68] [cursor=pointer]:
+                - /url: http://localhost:3000/admin/collections
+                - img [ref=e70] [cursor=pointer]
+                - text: Collections
+            - listitem [ref=e72]:
+              - link "Attributes" [ref=e73] [cursor=pointer]:
+                - /url: http://localhost:3000/admin/attributes
+                - img [ref=e75] [cursor=pointer]
+                - text: Attributes
+        - listitem [ref=e77]:
+          - generic [ref=e80]: Sale
+          - list [ref=e81]:
+            - listitem [ref=e82]:
+              - link "Orders" [ref=e83] [cursor=pointer]:
+                - /url: http://localhost:3000/admin/orders
+                - img [ref=e85] [cursor=pointer]
+                - text: Orders
+        - listitem [ref=e87]:
+          - generic [ref=e90]: Customer
+          - list [ref=e91]:
+            - listitem [ref=e92]:
+              - link "Customers" [ref=e93] [cursor=pointer]:
+                - /url: http://localhost:3000/admin/customers
+                - img [ref=e95] [cursor=pointer]
+                - text: Customers
+        - listitem [ref=e97]:
+          - generic [ref=e100]: Promotion
+          - list [ref=e101]:
+            - listitem [ref=e102]:
+              - link "Coupons" [ref=e103] [cursor=pointer]:
+                - /url: http://localhost:3000/admin/coupons
+                - img [ref=e105] [cursor=pointer]
+                - text: Coupons
+        - listitem [ref=e108]:
+          - generic [ref=e111]: CMS
+          - list [ref=e112]:
+            - listitem [ref=e113]:
+              - link "Pages" [ref=e114] [cursor=pointer]:
+                - /url: http://localhost:3000/admin/pages
+                - img [ref=e116] [cursor=pointer]
+                - text: Pages
+            - listitem [ref=e118]:
+              - link "Widgets" [ref=e119] [cursor=pointer]:
+                - /url: http://localhost:3000/admin/widgets
+                - img [ref=e121] [cursor=pointer]
+                - text: Widgets
+        - listitem [ref=e123]:
+          - generic [ref=e125]:
+            - img [ref=e127]
+            - link "Setting" [ref=e129] [cursor=pointer]:
+              - /url: http://localhost:3000/admin/setting/store
+          - list
+      - generic [ref=e130]:
+        - generic [ref=e131]:
+          - generic [ref=e133]:
+            - link [ref=e134] [cursor=pointer]:
+              - /url: http://localhost:3000/admin/coupons
+              - img [ref=e136] [cursor=pointer]
+            - heading "Create a new coupon" [level=1] [ref=e139]
+          - generic [ref=e140]:
+            - generic [ref=e141]:
+              - generic [ref=e142]:
+                - heading "General" [level=2] [ref=e144]
+                - generic [ref=e147]:
+                  - generic [ref=e148]:
+                    - generic [ref=e149]: Coupon code
+                    - textbox "Enter coupon code" [ref=e151]: FEST2025
+                  - generic [ref=e153]:
+                    - generic [ref=e154]: Description
+                    - textbox "Description" [ref=e156]: This Coupon is can be used during 2025 Festival Seasons.Check the Coupon Start date & End date for the validity of this Coupon.
+                  - generic [ref=e158]:
+                    - generic [ref=e159]: Status
+                    - link [ref=e161] [cursor=pointer]:
+                      - /url: "#"
+                  - generic [ref=e163]:
+                    - generic [ref=e165]:
+                      - generic [ref=e166]: Discount amount
+                      - textbox "Discount amount" [ref=e168]: "250"
+                    - generic [ref=e171]:
+                      - generic [ref=e172]: Start date
+                      - generic [ref=e173]:
+                        - textbox "Start date" [active] [ref=e174] [cursor=pointer]
+                        - img [ref=e177]
+                    - generic [ref=e180]:
+                      - generic [ref=e181]: End date
+                      - generic [ref=e182]:
+                        - textbox "End date" [ref=e183] [cursor=pointer]
+                        - img [ref=e186]
+                  - generic [ref=e190] [cursor=pointer]:
+                    - checkbox "Free shipping?"
+                    - generic [ref=e192] [cursor=pointer]: Free shipping?
+              - generic [ref=e193]:
+                - heading "Discount Type" [level=2] [ref=e195]
+                - generic [ref=e202]:
+                  - generic [ref=e204] [cursor=pointer]:
+                    - radio "Fixed discount to entire order"
+                    - generic [ref=e206] [cursor=pointer]: Fixed discount to entire order
+                  - generic [ref=e208] [cursor=pointer]:
+                    - radio "Percentage discount to entire order"
+                    - generic [ref=e210] [cursor=pointer]: Percentage discount to entire order
+                  - generic [ref=e212] [cursor=pointer]:
+                    - radio "Fixed discount to specific products"
+                    - generic [ref=e214] [cursor=pointer]: Fixed discount to specific products
+                  - generic [ref=e216] [cursor=pointer]:
+                    - radio "Percentage discount to specific products"
+                    - generic [ref=e218] [cursor=pointer]: Percentage discount to specific products
+                  - generic [ref=e220] [cursor=pointer]:
+                    - radio "Buy X get Y"
+                    - generic [ref=e222] [cursor=pointer]: Buy X get Y
+              - generic [ref=e223]:
+                - generic [ref=e225]:
+                  - heading "Order conditions" [level=2] [ref=e227]
+                  - generic [ref=e230]:
+                    - generic [ref=e231]:
+                      - generic [ref=e232]: Minimum purchase amount
+                      - textbox "Enter minimum purchase amount" [ref=e234]
+                    - generic [ref=e236]:
+                      - generic [ref=e237]: Minimum purchase qty
+                      - textbox "Enter minimum purchase qty" [ref=e239]
+                    - generic [ref=e241]:
+                      - generic [ref=e243]: Order must contains product matched bellow conditions(All)
+                      - table [ref=e244]:
+                        - rowgroup [ref=e245]:
+                          - row "Key Operator Value Minimum quantity" [ref=e246]:
+                            - cell "Key" [ref=e247]:
+                              - generic [ref=e248]: Key
+                            - cell "Operator" [ref=e249]:
+                              - generic [ref=e250]: Operator
+                            - cell "Value" [ref=e251]:
+                              - generic [ref=e252]: Value
+                            - cell "Minimum quantity" [ref=e253]:
+                              - generic [ref=e254]: Minimum quantity
+                            - cell [ref=e255]
+                        - rowgroup
+                      - generic [ref=e256]:
+                        - img [ref=e258]
+                        - link "Add product" [ref=e261] [cursor=pointer]:
+                          - /url: "#"
+                          - generic [ref=e262] [cursor=pointer]: Add product
+                - generic [ref=e264]:
+                  - heading "Customer conditions" [level=2] [ref=e266]
+                  - generic [ref=e269]:
+                    - generic [ref=e270]:
+                      - log [ref=e272]
+                      - generic [ref=e273]:
+                        - generic [ref=e274]:
+                          - generic [ref=e275]: Select...
+                          - combobox [ref=e277]
+                        - img [ref=e281]
+                    - generic [ref=e283]:
+                      - generic [ref=e284]: Customer email (empty for all)
+                      - generic [ref=e285]:
+                        - textbox "Enter customer emails" [ref=e286]
+                        - img [ref=e289]
+                      - generic [ref=e291]: Use comma when you have multi email
+                    - generic [ref=e292]:
+                      - generic [ref=e293]: Customer's purchase
+                      - textbox "Enter purchased amount" [ref=e295]
+                      - generic [ref=e297]: Minimum purchased amount
+            - generic [ref=e298]:
+              - button "Cancel" [ref=e299] [cursor=pointer]:
+                - generic [ref=e300] [cursor=pointer]: Cancel
+              - button "Save" [ref=e301] [cursor=pointer]:
+                - generic [ref=e302] [cursor=pointer]: Save
+        - generic [ref=e304]:
+          - generic [ref=e306]: © 2022 Evershop. All Rights Reserved.
+          - generic [ref=e308]: Version 2.0.1
+  - generic [ref=e309]:
+    - generic [ref=e310]:
+      - img [ref=e312] [cursor=pointer]
+      - generic [ref=e315]:
+        - combobox "Month" [ref=e316] [cursor=pointer]:
+          - option "January"
+          - option "February"
+          - option "March"
+          - option "April"
+          - option "May"
+          - option "June"
+          - option "July"
+          - option "August"
+          - option "September" [selected]
+          - option "October"
+          - option "November"
+          - option "December"
+        - spinbutton "Year" [ref=e318]: "2025"
+      - img [ref=e322] [cursor=pointer]
+    - generic [ref=e325]:
+      - generic [ref=e327]:
+        - generic [ref=e328]: Sun
+        - generic [ref=e329]: Mon
+        - generic [ref=e330]: Tue
+        - generic [ref=e331]: Wed
+        - generic [ref=e332]: Thu
+        - generic [ref=e333]: Fri
+        - generic [ref=e334]: Sat
+      - generic [ref=e336]:
+        - generic "August 31, 2025" [ref=e337]: "31"
+        - generic "September 1, 2025" [ref=e338] [cursor=pointer]: "1"
+        - generic "September 2, 2025" [ref=e339] [cursor=pointer]: "2"
+        - generic "September 3, 2025" [ref=e340] [cursor=pointer]: "3"
+        - generic "September 4, 2025" [ref=e341] [cursor=pointer]: "4"
+        - generic "September 5, 2025" [ref=e342] [cursor=pointer]: "5"
+        - generic "September 6, 2025" [ref=e343] [cursor=pointer]: "6"
+        - generic "September 7, 2025" [ref=e344] [cursor=pointer]: "7"
+        - generic "September 8, 2025" [ref=e345] [cursor=pointer]: "8"
+        - generic "September 9, 2025" [ref=e346] [cursor=pointer]: "9"
+        - generic "September 10, 2025" [ref=e347] [cursor=pointer]: "10"
+        - generic "September 11, 2025" [ref=e348] [cursor=pointer]: "11"
+        - generic "September 12, 2025" [ref=e349] [cursor=pointer]: "12"
+        - generic "September 13, 2025" [ref=e350] [cursor=pointer]: "13"
+        - generic "September 14, 2025" [ref=e351] [cursor=pointer]: "14"
+        - generic "September 15, 2025" [ref=e352] [cursor=pointer]: "15"
+        - generic "September 16, 2025" [ref=e353] [cursor=pointer]: "16"
+        - generic "September 17, 2025" [ref=e354] [cursor=pointer]: "17"
+        - generic "September 18, 2025" [ref=e355] [cursor=pointer]: "18"
+        - generic "September 19, 2025" [ref=e356] [cursor=pointer]: "19"
+        - generic "September 20, 2025" [ref=e357] [cursor=pointer]: "20"
+        - generic "September 21, 2025" [ref=e358] [cursor=pointer]: "21"
+        - generic "September 22, 2025" [ref=e359] [cursor=pointer]: "22"
+        - generic "September 23, 2025" [ref=e360] [cursor=pointer]: "23"
+        - generic "September 24, 2025" [ref=e361] [cursor=pointer]: "24"
+        - generic "September 25, 2025" [ref=e362] [cursor=pointer]: "25"
+        - generic "September 26, 2025" [ref=e363] [cursor=pointer]: "26"
+        - generic "September 27, 2025" [ref=e364] [cursor=pointer]: "27"
+        - generic "September 28, 2025" [ref=e365] [cursor=pointer]: "28"
+        - generic "September 29, 2025" [ref=e366] [cursor=pointer]: "29"
+        - generic "September 30, 2025" [ref=e367] [cursor=pointer]: "30"
+        - generic "October 1, 2025" [ref=e368]: "1"
+        - generic "October 2, 2025" [ref=e369]: "2"
+        - generic "October 3, 2025" [ref=e370]: "3"
+        - generic "October 4, 2025" [ref=e371]: "4"
+        - generic "October 5, 2025" [ref=e372]: "5"
+        - generic "October 6, 2025" [ref=e373]: "6"
+        - generic "October 7, 2025" [ref=e374]: "7"
+        - generic "October 8, 2025" [ref=e375]: "8"
+        - generic "October 9, 2025" [ref=e376]: "9"
+        - generic "October 10, 2025" [ref=e377]: "10"
+        - generic "October 11, 2025" [ref=e378]: "11"
+```
