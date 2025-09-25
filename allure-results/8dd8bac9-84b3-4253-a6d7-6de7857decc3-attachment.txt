@@ -1,8 +1,0 @@
-Enter coupon code
-Enter description
-Selected Date
-October
-5
-Selected Date
-November
-14

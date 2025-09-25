@@ -1,8 +1,8 @@
 import { test, expect } from "@playwright/test";
-import { getLocator, applocators } from "./locators/subscription.locator.ts";
+import { getLocator, applocators } from "./locators/subscription.locator";
 import testData from "./data/testData.json";
-import * as helper from "./utils/helper.ts";
-import { ENV } from "./utils/env.ts";
+import * as helper from "./utils/helper";
+import { ENV } from "./utils/env";
     
 test("AddingNewProduct", async ({page}) => {
       await page.goto(ENV.adminURL);
