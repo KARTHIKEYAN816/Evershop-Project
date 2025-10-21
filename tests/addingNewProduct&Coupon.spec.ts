@@ -3,12 +3,9 @@ import { SignupPage as SignupPageClass } from '../pages/signUpPage';
 import { newProductPage } from '../pages/newProductPage';
 import { newCouponPage } from '../pages/newCouponPage';
 import { BasePage } from '../pages/basePage';
-import { ENV } from './utils/env';
-import { getLocator, applocators } from "./locators/subscription.locator";
-import testData from "./data/testData.json";
-import * as helper from "./utils/helper";
 
-let basePage: BasePage;
+
+
 let NewProductPage : newProductPage;
 let signupPage: SignupPageClass;
 let NewCouponPage:newCouponPage;
@@ -26,10 +23,11 @@ test('Adding NewProduct',async({page})=>{
     
 });
 
-test.only('Adding New Coupon',async ({page})=>{
+test('Adding New Coupon',async ({page})=>{
     NewCouponPage = new newCouponPage(page);
     await NewCouponPage.newCoupon();
     // await page.pause();
 })
+
 
 });

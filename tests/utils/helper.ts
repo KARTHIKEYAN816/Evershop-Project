@@ -125,3 +125,18 @@ export async function selectingCategory(page:Page, CategoryPopUplocator:Locator,
   await CategoryPopUplocator.click();
   await CategoryTypeLocator.click();
 }
+export async function selectingProductFromList(page:Page,ProductName:string){
+  const rows = page.locator('.listing.sticky tbody tr:visible');
+    const rowCount = await rows.count();
+    for (let i = 0; i < rowCount; i++) {
+        const columns = rows.nth(i).locator('td:visible');
+        const columnCount=await columns.count();
+        for(let j=0; j<columnCount;j++){
+            const cellvalue=await columns.nth(j).textContent();
+            
+        if(cellvalue?.includes(ProductName)){
+            await columns.nth(2).click();
+        }
+        }
+    }
+} 

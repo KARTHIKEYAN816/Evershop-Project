@@ -1,8 +1,8 @@
 import { test, expect } from "@playwright/test";
-import { getLocator, SubscriptionLocators } from "C:/Automation/Playwright-Karthikeyan-/tests/locators/subscription.locator.ts";
+import { getLocator } from "C:/Automation/Playwright-Karthikeyan-/tests/locators/subscription.locator";
 import testData from "C:/Automation/Playwright-Karthikeyan-/tests/data/testData.json";
-import * as helper from "C:/Automation/Playwright-Karthikeyan-/tests/utils/helper.ts";
-import { ENV } from "C:/Automation/Playwright-Karthikeyan-/tests/utils/env.ts";
+import * as helper from "C:/Automation/Playwright-Karthikeyan-/tests/utils/helper";
+import { ENV } from "C:/Automation/Playwright-Karthikeyan-/tests/utils/env";
  
 const randomEmail = helper.generateRandomEmail(testData.user.email);
 
@@ -15,4 +15,5 @@ test('Slider',async({page})=>{
       //await console.log(value);
       
       await expect(page.getByTestId('add-form').getByText(value)).toBeVisible();
+      await page.pause();
 });

@@ -105,6 +105,22 @@ Coupon:{
   CustomerEmail:{role:'textbox'as const, name: 'Enter customer emails'} as RoleLocator,
   CustomerPurchase:{role:'textbox'as const, name: 'Enter purchased amount' } as RoleLocator,
   CouponSave:{role: 'button'as const, name: 'Save' } as RoleLocator
+},
+Dashboard:{
+  QuickLinks:{
+    DashBoard:{role:"link", name:"Dashboard"} as RoleLocator,
+    NewProduct:{role:"link", name:"New Product"} as RoleLocator,
+    NewCoupon:{role:"link", name:"New Coupon"} as RoleLocator,
+  },
+  Catalog:{
+  Products:{role:"link", name:"Products"} as RoleLocator,
+  Categories:{role:"link", name:"Categories"} as RoleLocator,
+  Collections:{role:"link", name:"Collections"} as RoleLocator,
+  Attributes:{role:"link", name:"Attributes"} as RoleLocator,
+  },
+  Sale:{
+  Orders:{role:"link", name:"Orders"} as RoleLocator,
+  }
 }
 
 };
